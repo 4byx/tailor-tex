@@ -1,0 +1,14 @@
+version: '3.8'
+
+services:
+  resume-tailor:
+    build: .
+    ports:
+      - "3000:3000"
+    environment:
+      # You must provide your Gemini API Key here or in an .env file
+      - GEMINI_API_KEY=${GEMINI_API_KEY}
+    restart: always
+
+# Command to build and run:
+# docker-compose up --build -d
